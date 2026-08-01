@@ -7,7 +7,7 @@ export default function TowerLimitedEdition() {
         <Reveal className="order-2 md:order-1">
           <div className="glass-card flex aspect-square items-center justify-center rounded-[2.5rem] bg-sage-soft/10 p-10">
             <svg viewBox="0 0 200 260" className="h-full w-full drop-shadow-xl">
-              <rect x="85" y="20" width="30" height="200" rx="15" fill="#0F3D2E" />
+              <rect x="85" y="20" width="30" height="200" rx="15" className="fill-emerald-deep" />
               {[0, 1, 2, 3, 4].map((i) => (
                 <ellipse
                   key={i}
@@ -15,11 +15,11 @@ export default function TowerLimitedEdition() {
                   cy={55 + i * 38}
                   rx="55"
                   ry="16"
-                  fill="#3DDC97"
+                  className="fill-mint-electric"
                   opacity={0.9 - i * 0.08}
                 />
               ))}
-              <rect x="70" y="222" width="60" height="28" rx="8" fill="#1C1C1C" />
+              <rect x="70" y="222" width="60" height="28" rx="8" className="fill-charcoal" />
             </svg>
           </div>
         </Reveal>

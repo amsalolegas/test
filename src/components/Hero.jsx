@@ -45,7 +45,7 @@ export default function Hero() {
               className="h-3/4 w-3/4 drop-shadow-2xl"
               aria-label="איור מגדל Norman Garden"
             >
-              <rect x="85" y="20" width="30" height="200" rx="15" fill="#A8C3A0" />
+              <rect x="85" y="20" width="30" height="200" rx="15" className="fill-sage-soft" />
               {[0, 1, 2, 3, 4].map((i) => (
                 <ellipse
                   key={i}
@@ -53,11 +53,11 @@ export default function Hero() {
                   cy={55 + i * 38}
                   rx="55"
                   ry="16"
-                  fill="#3DDC97"
+                  className="fill-mint-electric"
                   opacity={0.9 - i * 0.08}
                 />
               ))}
-              <rect x="70" y="222" width="60" height="28" rx="8" fill="#0F3D2E" />
+              <rect x="70" y="222" width="60" height="28" rx="8" className="fill-emerald-deep" />
             </svg>
           </div>
         </motion.div>

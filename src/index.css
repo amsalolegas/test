@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-warm-white text-charcoal font-body;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-heading;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/60 backdrop-blur-md border border-white/40 shadow-lg shadow-emerald-deep/5;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-mint-electric px-8 py-3.5 font-heading font-bold text-emerald-deep transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-mint-electric/30;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-full border-2 border-emerald-deep px-8 py-3.5 font-heading font-bold text-emerald-deep transition-all duration-300 hover:bg-emerald-deep hover:text-warm-white;
+  }
+
+  .section-label {
+    @apply text-sm font-bold uppercase tracking-widest text-mint-electric;
+  }
+}
